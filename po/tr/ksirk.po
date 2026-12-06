@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kdegames-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:54+0000\n"
-"PO-Revision-Date: 2026-11-26 18:14+0300\n"
+"PO-Revision-Date: 2026-12-05 21:49+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -2650,7 +2650,7 @@ msgstr "Hata — Bilinmeyen tema tam sayı verisi: "
 #: Sprites/skinSpritesData.cpp:104
 #, kde-format
 msgid "Error - Unknown skin string data: "
-msgstr "Hata — Bilinmeyen tema dizisi verisi: "
+msgstr "Hata — Bilinmeyen tema dizgesi verisi: "
 
 #~ msgid "Player number %1, please enter your name and choose your nation:"
 #~ msgstr "%1 numaralı oyuncu, lütfen adınızı girin ve ulusunuzu seçin:"
