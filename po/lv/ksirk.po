@@ -3,13 +3,14 @@
 #
 # Einars Sprugis <einars8@gmail.com>, 2010.
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:54+0000\n"
-"PO-Revision-Date: 2025-06-18 16:40+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.04.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -359,7 +360,7 @@ msgstr "Gabona"
 #. i18n: file skins/legacy/Data/world.desktop line 567
 #, no-c-format, kde-format
 msgid "Groenland"
-msgstr "Gronlande"
+msgstr "Grenlande"
 
 #. i18n: file skins/default/Data/world.desktop line 162
 #. i18n: file skins/default/Data/world.desktop line 559
@@ -423,7 +424,7 @@ msgstr "Irāna"
 #. i18n: file skins/legacy/Data/world.desktop line 567
 #, no-c-format, kde-format
 msgid "Island"
-msgstr "Sala"
+msgstr "Islande"
 
 #. i18n: file skins/default/Data/world.desktop line 202
 #. i18n: file skins/default/Data/world.desktop line 567
@@ -477,7 +478,7 @@ msgstr "Japāna"
 #. i18n: file skins/legacy/Data/world.desktop line 567
 #, no-c-format, kde-format
 msgid "Kazakstan"
-msgstr "Kazakstāna"
+msgstr "Kazahstāna"
 
 #. i18n: file skins/default/Data/world.desktop line 228
 #. i18n: file skins/default/Data/world.desktop line 559
@@ -617,7 +618,7 @@ msgstr "Ziemeļamerika"
 #. i18n: file skins/legacy/Data/world.desktop line 567
 #, no-c-format, kde-format
 msgid "Occidental Australia"
-msgstr "Okidentālā Austrālija"
+msgstr "Rietumaustrālija"
 
 #. i18n: file skins/default/Data/world.desktop line 303
 #. i18n: file skins/default/Data/world.desktop line 559
@@ -946,7 +947,7 @@ msgstr "%1, tev būs jāiekaro %2 valstis."
 #. i18n: file skins/legacy/Data/world.desktop line 524
 #, no-c-format, kde-format
 msgid "*"
-msgstr ""
+msgstr "*"
 
 #. i18n: file skins/default/Data/world.desktop line 517
 #. i18n: file skins/static/Data/world.desktop line 525
@@ -1043,7 +1044,7 @@ msgstr "Anglija"
 #. i18n: file skins/legacy/Data/world.desktop line 567
 #, no-c-format, kde-format
 msgid "Middle East"
-msgstr "Vidējie Austrumi"
+msgstr "Tuvie Austrumi"
 
 #. i18n: file skins/static/Data/world.desktop line 568
 #, no-c-format, kde-format
@@ -1088,7 +1089,7 @@ msgstr "Nākamais spēlētājs"
 #, kde-format
 msgctxt "@action"
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #: decoratedgameframe.cpp:106 kgamewin.cpp:332 kgamewin.cpp:1214
 #: kgamewin.cpp:1226 kgamewin.cpp:2383
@@ -1351,7 +1352,7 @@ msgstr "Atcelt"
 #: Dialogs/tcpconnectwidget.ui:125
 #, kde-format
 msgid "Next"
-msgstr "Nākamais"
+msgstr "Tālāk"
 
 #: Dialogs/newGameDialogImpl.cpp:128 newgamesetup.cpp:44
 #, kde-format
@@ -1360,7 +1361,7 @@ msgid ""
 "Program cannot continue"
 msgstr ""
 "Apdaru mape nav atrasta — pārbaudiet savu instalāciju\n"
-"Programma nevar turpināt"
+"Lietotne nevar turpināt"
 
 #: Dialogs/newGameDialogImpl.cpp:129 GameLogic/aiplayer.cpp:511
 #: newgamesetup.cpp:45 Sprites/skinSpritesData.cpp:89
@@ -1429,7 +1430,7 @@ msgstr "Tīkls"
 #: Dialogs/tcpconnectwidget.ui:118
 #, kde-format
 msgid "Previous"
-msgstr "Iepriekšējais"
+msgstr "Atpakaļ"
 
 #. i18n: ectx: property (text), widget (QPushButton, finishButton)
 #: Dialogs/newGameSummary.ui:236
@@ -1597,23 +1598,23 @@ msgstr "Jaunas spēles apstiprinājums"
 #, kde-format
 msgctxt "@action:button"
 msgid "Join New Game"
-msgstr "Pievienoties jaunais spēlei"
+msgstr "Pievienoties jaunai spēlei"
 
 #: GameLogic/gameautomaton.cpp:1362
 #, kde-format
 msgid "%1 (%2) joined game ; waiting for %3 players to connect"
-msgstr "%1 (%2) pievienojās spēlei; gaida pievienojamies %3 spēlētājus"
+msgstr "%1 (%2) pievienojās spēlei; gaida, kamēr pievienosies vēl %3 spēlētāji"
 
 #: GameLogic/gameautomaton.cpp:1468
 #, kde-format
 msgid "Please choose another name."
-msgstr "Izvēlies citu vārdu"
+msgstr "Izvēlies citu vārdu."
 
 #: GameLogic/gameautomaton.cpp:1468
 #, kde-format
 msgctxt "@title:window"
 msgid "Name Already Used"
-msgstr "Vārds jau tiek izmantots!"
+msgstr "Vārds jau tiek izmantots"
 
 #: GameLogic/gameautomaton.cpp:1474
 #, kde-format
@@ -1640,7 +1641,7 @@ msgstr "Izvēlies citu valsti."
 #, kde-format
 msgctxt "@title:window"
 msgid "Nation Already Used"
-msgstr "Valsts jau ir aizņemta!"
+msgstr "Valsts jau ir aizņemta"
 
 #: GameLogic/gameautomaton.cpp:1623
 #, kde-format
@@ -1748,14 +1749,14 @@ msgid ""
 "You entered an invalid password.\n"
 "Please try again."
 msgstr ""
-"Tu ievadīji nepareizu paroli.\n"
+"Tu ievadīji nederīgu paroli.\n"
 "Lūdzu, mēģini vēlreiz."
 
 #: GameLogic/gameautomaton.cpp:2387
 #, kde-format
 msgctxt "@title:window"
 msgid "Invalid Password"
-msgstr "Nepareiza parole"
+msgstr "Nederīga parole"
 
 #: GameLogic/gameautomaton.cpp:2588
 #, kde-format
@@ -1892,7 +1893,7 @@ msgid ""
 "Program cannot continue"
 msgstr ""
 "Pūla datnes nosaukums nav atrasts\n"
-"Programma darbību turpināt nevar"
+"Lietotne darbību turpināt nevar"
 
 #: GameLogic/onu.cpp:135
 #, kde-format
@@ -1901,7 +1902,7 @@ msgid ""
 "Program cannot continue"
 msgstr ""
 "Kartes maskas attēls nav atrasts\n"
-"Programma darbību turpināt nevar"
+"Lietotne darbību turpināt nevar"
 
 #: gestionSprites.cpp:72 gestionSprites.cpp:106 gestionSprites.cpp:157
 #, kde-format
@@ -1919,7 +1920,7 @@ msgstr "Pārvieto %1 armijas no %2 uz %3"
 msgid ""
 "Sound roule not found - Verify your installation<br>Program cannot continue"
 msgstr ""
-"Skaņa „roule“ nav atrasta — pārbaudi programmas instalāciju<br>Programma "
+"Skaņa „roule“ nav atrasta — pārbaudi lietotnes instalāciju<br>Lietotne "
 "darbību turpināt nevar"
 
 #: gestionSprites.cpp:798
@@ -1927,8 +1928,8 @@ msgstr ""
 msgid ""
 "Sound cannon not found - Verify your installation<br>Program cannot continue"
 msgstr ""
-"Skaņa „lielgabals“ nav atrasta — pārbaudiet programmas "
-"instalāciju<br>Programma darbību turpināt nevar"
+"Skaņa „lielgabals“ nav atrasta — pārbaudiet lietotnes "
+"instalāciju<br>Lietotne darbību turpināt nevar"
 
 #: gestionSprites.cpp:873 gestionSprites.cpp:893 gestionSprites.cpp:994
 #: gestionSprites.cpp:1031 gestionSprites.cpp:1066 gestionSprites.cpp:1120
@@ -1938,8 +1939,8 @@ msgid ""
 "Sound crash not found - Verify your installation\n"
 "Program cannot continue"
 msgstr ""
-"Skaņa „avārija“ nav atrasta — pārbaudiet programmas instalāciju\n"
-"Programma darbību turpināt nevar"
+"Skaņa „avārija“ nav atrasta — pārbaudiet lietotnes instalāciju\n"
+"Lietotne darbību turpināt nevar"
 
 #: gestionSprites.cpp:1235
 #, kde-format
@@ -1954,13 +1955,12 @@ msgstr "Kļūda: „who“ vajadzētu būt 0, 1 vai 2."
 #: kgamewin.cpp:139 kgamewin.cpp:641
 #, kde-format
 msgid "Cannot load icon<br>Program cannot continue"
-msgstr "Neizdevās ielādēt ikonu<br>Programma darbību turpināt nevar"
+msgstr "Neizdevās ielādēt ikonu<br>Lietotne darbību turpināt nevar"
 
 #: kgamewin.cpp:302 kgamewin.cpp:319
 #, kde-format
 msgid "Cannot load button image %1<br>Program cannot continue"
-msgstr ""
-"Neizdevās ielādēt pogas attēlu „%1“<br>Programma darbību turpināt nevar"
+msgstr "Neizdevās ielādēt pogas attēlu „%1“<br>Lietotne darbību turpināt nevar"
 
 #: kgamewin.cpp:305
 #, kde-format
@@ -2040,8 +2040,8 @@ msgid ""
 "World definition file not found - Verify your installation<br>Program cannot "
 "continue"
 msgstr ""
-"Pasaules definīcijas datne nav atrasta — pārbaudiet programmas "
-"instalāciju<br>Programma darbību turpināt nevar"
+"Pasaules definīcijas datne nav atrasta — pārbaudiet lietotnes "
+"instalāciju<br>Lietotne darbību turpināt nevar"
 
 #: kgamewin.cpp:704
 #, kde-format
@@ -2111,7 +2111,7 @@ msgstr "Ielādēt spēli"
 #: kgamewin.cpp:1037
 #, kde-format
 msgid "Waiting for the connection of %1 network players."
-msgstr "Gaida pieslēdzamies %1 tīkla spēlētājus."
+msgstr "Gaida, kamēr pievienosies %1 tīkla spēlētāji."
 
 #: kgamewin.cpp:1116
 #, kde-format
@@ -2152,7 +2152,7 @@ msgstr "Automātiska aizstāvēšanās"
 #: kgamewin.cpp:1266
 #, kde-format
 msgid "Waiting for %1 players to connect"
-msgstr "Gaida pievienojamies %1 spēlētājus"
+msgstr "Gaida, kamēr pievienosies %1 spēlētāji"
 
 #: kgamewin.cpp:1656 kgamewin.cpp:1696
 msgid "There is no country here!"
@@ -2365,9 +2365,9 @@ msgstr[2] "<font color=\"red\">Uzbrūk</font> ar %1 armijām.<br>"
 #, kde-format
 msgid "<font color=\"blue\">Defend</font> with 1 army.<br>"
 msgid_plural "<font color=\"blue\">Defend</font> with %1 armies.<br>"
-msgstr[0] "<font color=\"red\">Aizstāvas</font> ar %1 armiju.<br>"
-msgstr[1] "<font color=\"red\">Aizstāvas</font> ar %1 armijām.<br>"
-msgstr[2] "<font color=\"red\">Aizstāvas</font> ar %1 armijām.<br>"
+msgstr[0] "<font color=\"blue\">Aizstāvas</font> ar %1 armiju.<br>"
+msgstr[1] "<font color=\"blue\">Aizstāvas</font> ar %1 armijām.<br>"
+msgstr[2] "<font color=\"blue\">Aizstāvas</font> ar %1 armijām.<br>"
 
 #: krightdialog.cpp:265
 #, kde-format
@@ -2385,7 +2385,7 @@ msgstr "Apturēt automātisko aizsardzību"
 #, kde-format
 msgctxt "@action:button"
 msgid "Valid"
-msgstr "Derīgs"
+msgstr "Apstiprināt"
 
 #: krightdialog.cpp:299
 #, kde-format
@@ -2405,7 +2405,7 @@ msgid "%1 army to place"
 msgid_plural "%1 armies to place"
 msgstr[0] "%1 armija, ko izvietot"
 msgstr[1] "%1 armijas, ko izvietot"
-msgstr[2] "%1 armijas, ko izvietot"
+msgstr[2] "%1 armiju, ko izvietot"
 
 #: krightdialog.cpp:375
 #, kde-format
@@ -2418,7 +2418,7 @@ msgid "1 army to place"
 msgid_plural "%1 armies to place"
 msgstr[0] "%1 armija, ko izvietot"
 msgstr[1] "%1 armijas, ko izvietot"
-msgstr[2] "%1 armijas, ko izvietot"
+msgstr[2] "%1 armiju, ko izvietot"
 
 #: krightdialog.cpp:392
 #, kde-format
@@ -2445,7 +2445,7 @@ msgstr "Iestatījumi"
 #: ksirksettings.kcfg:9
 #, kde-format
 msgid "The sprites speed: slow, normal, quick, immediate"
-msgstr "Figūru ātrums: lēni, normāli, ātri, nekavējoties"
+msgstr "Figūru ātrums: lēni, parasti, ātri, nekavējoties"
 
 #. i18n: ectx: label, entry (soundEnabled), group (General)
 #: ksirksettings.kcfg:13
@@ -2508,7 +2508,7 @@ msgstr "Pasaules dominēšanas stratēģijas spēle"
 #: main.cpp:46
 #, kde-format
 msgid "(c) 2002-2015, Gaël de Chalendar\n"
-msgstr "(c) 2002—2015, Gaël de Chalendar\n"
+msgstr "(c) 2002–2015, Gaël de Chalendar\n"
 
 #: main.cpp:47
 #, kde-format
@@ -2552,7 +2552,7 @@ msgstr "Michal Golunski (poļu tulkojums)"
 #: main.cpp:55
 #, kde-format
 msgid "French students of the 'IUP ISI 2007-2008':"
-msgstr "„IUP ISI 2007—2008“ franču studenti:"
+msgstr "„IUP ISI 2007–2008“ franču studenti:"
 
 #: main.cpp:56
 #, kde-format
@@ -2613,7 +2613,7 @@ msgstr "Skaņa ir ieslēgta"
 #: preferences.ui:48
 #, kde-format
 msgid "Sprites speed (slow, normal, rapid, immediate):"
-msgstr "Figūru ātrums (lēni, normāli, ātri, nekavējoties):"
+msgstr "Figūru ātrums (lēni, parasti, ātri, nekavējoties):"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_helpEnabled)
 #: preferences.ui:92
@@ -2679,7 +2679,6 @@ msgstr "Kļūda — nezināmi „skin string“ dati: "
 #~ msgstr "Fatāla kļūda!"
 
 #, fuzzy
-#~| msgid "Ksirk - New game properties"
 #~ msgid "KsirK - New game properties"
 #~ msgstr "Ksirk - jaunas spēles īpašības"
 
@@ -2702,19 +2701,16 @@ msgstr "Kļūda — nezināmi „skin string“ dati: "
 #~ msgstr "Kļūda!"
 
 #, fuzzy
-#~| msgid "KsirK - Load Game"
 #~ msgctxt "@title:window"
 #~ msgid "KsirK - Load Game"
 #~ msgstr "KsirK - ielādēt spēli"
 
 #, fuzzy
-#~| msgid "KsirK - Save Game"
 #~ msgctxt "@title:window"
 #~ msgid "KsirK - Save Game"
 #~ msgstr "KsirK - saglabāt spēli"
 
 #, fuzzy
-#~| msgid "Load"
 #~ msgid "Load..."
 #~ msgstr "Ielādēt"
 
@@ -2782,7 +2778,6 @@ msgstr "Kļūda — nezināmi „skin string“ dati: "
 #~ msgstr "Pievienoties izvēlētajai spēlei"
 
 #, fuzzy
-#~| msgid "Load a Saved Game"
 #~ msgid "Load a Saved Game..."
 #~ msgstr "Ielādēt saglabātu spēli"
 
