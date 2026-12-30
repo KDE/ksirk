@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kdegames-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:54+0000\n"
-"PO-Revision-Date: 2026-12-05 21:49+0300\n"
+"PO-Revision-Date: 2026-12-29 23:24+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -1186,13 +1186,13 @@ msgid ""
 "You are moving armies from <font color=\"red\">%1</font> to <font color="
 "\"blue\">%2</font>!"
 msgstr ""
-"<font color=\"blue\">%2</font> ülkesinden <font color=\"red\">%1</font> "
+"<font color=\"red\">%1</font> ülkesinden <font color=\"blue\">%2</font> "
 "ülkesine ordularınızı taşıyorsunuz!"
 
 #: Dialogs/InvasionSlider.cpp:106
 #, kde-format
 msgid "<br><i>Choose the number of armies to move.</i>"
-msgstr "<br><i>Saldırı için kaç ordu kullanacağınızı seçin.</i>"
+msgstr "<br><i>Taşınacak ordu sayısını seçin.</i>"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, JoinGameDialog)
 #: Dialogs/joingame.ui:13
@@ -1276,7 +1276,7 @@ msgstr "Tema:"
 #: Dialogs/newGameDialog.ui:113
 #, kde-format
 msgid "Choose the skin (map, nationalities, etc.) to use for this game."
-msgstr "Bu oyunda kullanmak için temayı seçin (harita, uluslar, v.s.)."
+msgstr "Bu oyunda kullanmak için temayı seçin (harita, uluslar, vb.)."
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, skinCombo)
 #: Dialogs/newGameDialog.ui:116
@@ -1313,7 +1313,7 @@ msgstr ""
 #: Dialogs/newGameDialog.ui:159
 #, kde-format
 msgid "In this mode, a player will have to conquer all the world to win."
-msgstr "Bu modda, oyuncular kazanmak için bütün dünyayı fethetmek zorundalar."
+msgstr "Bu kipte, oyuncular kazanmak için bütün dünyayı fethetmek zorundalar."
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioWorld)
 #: Dialogs/newGameDialog.ui:162
@@ -1334,7 +1334,7 @@ msgid ""
 "In this mode, a goal will be assigned to each player, which he will have to "
 "reach in order to win."
 msgstr ""
-"Bu modda her oyuncuya kazanmaları için tamamlamaları gereken bir hedef "
+"Bu kipte her oyuncuya kazanmaları için tamamlamaları gereken bir hedef "
 "atanacak."
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioGoal)
@@ -2377,13 +2377,13 @@ msgstr "Kendiliğinden Savunmayı Durdur"
 #, kde-format
 msgctxt "@action:button"
 msgid "Valid"
-msgstr "Geçerli"
+msgstr "Onayla"
 
 #: krightdialog.cpp:299
 #, kde-format
 msgctxt "@action:button"
 msgid "Recycle"
-msgstr "Yeniden Çevrime Sok"
+msgstr "Yeniden Dağıt"
 
 #: krightdialog.cpp:300
 #, kde-format
@@ -2579,7 +2579,7 @@ msgstr "Yeni Standart TCP/IP Ağ Oyunu"
 #: mainMenu.ui:111
 #, kde-format
 msgid "Join Standard TCP/IP Network Game"
-msgstr "Bir Standart TCP/IP ağ oyununa katıl"
+msgstr "Standart TCP/IP Ağ Oyununa Katıl"
 
 #. i18n: ectx: property (text), widget (QPushButton, pbLoad)
 #: mainMenu.ui:118
